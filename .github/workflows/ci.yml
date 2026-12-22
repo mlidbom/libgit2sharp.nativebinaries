@@ -55,8 +55,6 @@ jobs:
       - name: Build macOS
         if: runner.os == 'macOS'
         run: ./build.libgit2.sh
-        env:
-          DEVELOPER_DIR: /Applications/Xcode_16.2.app
       - name: Setup QEMU
         if: matrix.name == 'linux-musl-arm' || matrix.name == 'linux-musl-arm64'
         run: docker run --rm --privileged multiarch/qemu-user-static:register --reset
