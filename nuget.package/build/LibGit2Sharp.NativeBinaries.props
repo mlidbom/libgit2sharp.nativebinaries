@@ -1,7 +1,7 @@
 <Project>
   <PropertyGroup>
     <libgit2_propsfile>$(MSBuildThisFileFullPath)</libgit2_propsfile>
-    <libgit2_hash>5853918c4c6a7b12f8becf4bd11ff4362ebb9020</libgit2_hash>
-    <libgit2_filename>git2-5853918</libgit2_filename>
+    <libgit2_hash>22ebbe6b04048de51b74d4735de48503f9f3a7b6</libgit2_hash>
+    <libgit2_filename>git2-22ebbe6</libgit2_filename>
   </PropertyGroup>
 </Project>
