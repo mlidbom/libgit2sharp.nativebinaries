@@ -96,7 +96,7 @@ jobs:
     name: Publish to the Compze feed
     if: startsWith(github.ref, 'refs/tags/') && contains(github.ref, '-compze.')
     needs: package
-    uses: mlidbom/nuget-feed/.github/workflows/publish.yml@decbe21f536d99e2d7b8c75cf317938001e0efb5
+    uses: mlidbom/nuget-feed/.github/workflows/publish.yml@1cb9ce40f2f24cf4eadf667a9ab8e50b4852a2b6
     with:
       artifact: NuGet package
     secrets:
