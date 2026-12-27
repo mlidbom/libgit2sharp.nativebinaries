@@ -3,4 +3,3 @@
 
 # The shared Claude config
 .claude/*.sh text eol=lf
-.claude/skills/shared-* symlink=dir
